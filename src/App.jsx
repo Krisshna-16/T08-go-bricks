@@ -280,6 +280,41 @@ const WORKSPACE_DATA = {
   }
 };
 
+const deptChannelData = [
+  { name: 'General', channels: 3 },
+  { name: 'Tech Dept', channels: 3 },
+  { name: 'Product Res', channels: 3 },
+  { name: 'Production', channels: 3 },
+  { name: 'Content', channels: 3 },
+  { name: 'Operations', channels: 3 }
+];
+
+const resourceData = [
+  { name: 'General', resources: 6 },
+  { name: 'Tech Dept', resources: 5 },
+  { name: 'Product Res', resources: 4 },
+  { name: 'Production', resources: 4 },
+  { name: 'Content', resources: 4 },
+  { name: 'Operations', resources: 3 }
+];
+
+const roleBreakdownData = [
+  { name: 'Administrators', count: 2, percent: 10, fill: '#00FF41' },
+  { name: 'Department Leads', count: 5, percent: 20, fill: '#00D135' },
+  { name: 'Team Members', count: 22, percent: 55, fill: '#00A329' },
+  { name: 'Guests', count: 8, percent: 15, fill: '#00751D' }
+];
+
+const automationActivityData = [
+  { day: 'Mon', runs: 85 },
+  { day: 'Tue', runs: 110 },
+  { day: 'Wed', runs: 125 },
+  { day: 'Thu', runs: 95 },
+  { day: 'Fri', runs: 180 },
+  { day: 'Sat', runs: 40 },
+  { day: 'Sun', runs: 30 }
+];
+
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
   const [selectedChannel, setSelectedChannel] = useState(WORKSPACE_DATA.general.channels[0]);
